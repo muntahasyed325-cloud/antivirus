@@ -1,0 +1,23 @@
+:root { --bg:#f3f7f6; --card:#fff; --ink:#102a2c; --main:#0b6e69; --warn:#b3362b; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body { font-family:"Trebuchet MS",Verdana,sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; padding:18px 6%; background:var(--ink); color:#fff; }
+.logo { font-size:1.4rem; }
+nav a { color:#fff; margin-right:18px; text-decoration:none; }
+nav a:hover { text-decoration:underline; }
+section { padding:48px 6%; }
+.hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:32px; align-items:center; background:var(--main); color:#fff; }
+h1 { font-size:2.4rem; line-height:1.2; margin-bottom:14px; }
+h2 { margin-bottom:16px; }
+.scanner { background:var(--card); color:var(--ink); padding:24px; border-radius:14px; text-align:center; }
+.button { display:inline-block; background:var(--ink); color:#fff; padding:12px 24px; border-radius:8px; cursor:pointer; }
+input[type=file] { position:absolute; opacity:0; width:1px; height:1px; }
+input:focus-visible + .bar { outline:3px solid var(--main); }
+.bar { height:8px; background:#d5e3e1; margin:20px 0; border-radius:4px; overflow:hidden; }
+.bar span { display:block; height:100%; width:0; background:var(--main); transition:width 1s; }
+#result { overflow-wrap:anywhere; }
+#result.warn { color:var(--warn); font-weight:bold; }
+dt { font-weight:bold; margin-top:12px; }
+ul { padding-left:20px; }
+footer { padding:24px 6%; background:var(--ink); color:#fff; font-size:.9rem; }

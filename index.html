@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SafeNest Antivirus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong class="logo">SafeNest</strong>
+    <nav><a href="#scan">Scan</a><a href="#features">Features</a><a href="#tips">Safety tips</a></nav>
+  </header>
+
+  <main>
+    <section class="hero" id="scan">
+      <div>
+        <h1>Check a file before you open it</h1>
+        <p>Pick any file. SafeNest looks for risky file types and disguised names. Your file never leaves your device.</p>
+      </div>
+      <div class="scanner">
+        <label for="file" class="button">Choose a file</label>
+        <input type="file" id="file">
+        <div class="bar"><span id="progress"></span></div>
+        <div id="result" aria-live="polite">No file checked yet.</div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>What it checks</h2>
+      <dl>
+        <dt>Risky file types</dt><dd>Programs and scripts such as .exe, .bat and .vbs.</dd>
+        <dt>Double extensions</dt><dd>Tricks such as photo.jpg.exe.</dd>
+        <dt>File fingerprint</dt><dd>A SHA-256 code you can compare with the original.</dd>
+      </dl>
+    </section>
+
+    <section id="tips">
+      <h2>Stay safe online</h2>
+      <ul>
+        <li>Keep your system and browser updated.</li>
+        <li>Do not open attachments from unknown senders.</li>
+        <li>Use a different strong password for each account.</li>
+        <li>Back up important files.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>Student project demo. It is not a real antivirus and cannot detect or remove viruses.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
